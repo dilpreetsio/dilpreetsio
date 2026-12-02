@@ -1,7 +1,7 @@
 # Hi, 👋 I'm Dilpreet
 A software developer, building cool things. <br> <br>
 I'm currently working on: <br/>
-[Wowshot](https://wowshot.io): Create beautiful product videos <br/>
+
 [Superdesigner](https://superdesigner.co): Create designs in a few clicks <br/>
 [Unicorn icons](https://unicornicons.com):  A collection of rive & lottie icons <br/> <br/>
 
